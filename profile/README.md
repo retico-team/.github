@@ -27,7 +27,7 @@ Retico has bindings for the Furhat Misty II, Digital Dream Labs Cozmo and Vector
 <img src="https://anki.bot/cdn/shop/products/Vector_Product_LookingRight_1000px.jpg" width=5% height=50%>&nbsp;
 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRggJ8aGEBi1lUquEd8dJTFImgeAlPmVDEkCYxWuaSl6g" width=15% height=100%>&nbsp;
 <img src="" width=5% height=50%>&nbsp;
-<img src="https://i.kickstarter.com/assets/036/769/212/822514de72c639c86faf4e7ef8e7eef0_original.jpg?anim=false" width=5% height=50%>&nbsp;
+<img src="https://robotica.es/images/robot-thumbnails/42f57a4825314fe2ecce-320.webp" width=5% height=50%>&nbsp;
 
 
 
